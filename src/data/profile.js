@@ -11,12 +11,12 @@ export const profile = {
   // Set to a path under /public (e.g. "/resume.pdf") to show the Resume button.
   resumeUrl: "",
   // Set to a path under /public (e.g. "/portrait.jpg"); empty shows initials.
-  portraitUrl: "",
+  portraitUrl: "/portrait.jpg",
   email: "dejitoleiniar06@gmail.com",
   socials: {
     // Add these when on your personal machine — icons appear automatically.
     github: "https://github.com/rdejito",
-    linkedin: "",
+    linkedin: "www.linkedin.com/in/rainiel-dejito-b60288394",
   },
 };
 

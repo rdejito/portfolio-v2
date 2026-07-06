@@ -1,4 +1,4 @@
-# Personal Portfolio — Rainiel Dejito
+# Personal Portfolio
 
 A single-page developer portfolio built with React, Vite, and MUI. Dark-first with a
 light-mode toggle, ambient gradient background, and scroll-reveal animations.

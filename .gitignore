@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Internal working artifacts (design docs, QA reports) — not part of the site
+plans
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

@@ -8,9 +8,9 @@ export const projects = [
     description:
       "This site — a single-page portfolio built with React, Vite, and MUI, " +
       "featuring a dark-first theme with a light-mode toggle.",
-    image: "",
+    image: "/snapshot-portfolio.png",
     tags: ["React", "Vite", "MUI"],
-    repoUrl: "",
-    liveUrl: "",
+    repoUrl: "https://github.com/rdejito/portfolio-v2",
+    liveUrl: "https://portfolio-lovat-gamma-49.vercel.app/",
   },
 ];

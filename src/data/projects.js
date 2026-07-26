@@ -13,4 +13,13 @@ export const projects = [
     repoUrl: "https://github.com/rdejito/portfolio-v2",
     liveUrl: "https://portfolio-lovat-gamma-49.vercel.app/",
   },
+  {
+    title: "Pomodoro Timer",
+    description:
+      "A very simple pomodoro timer created with React + Vite + other packages.",
+    image: "",
+    tags: ["React", "Vite"],
+    repoUrl: "https://github.com/rdejito/very-basic-pomodoro",
+    liveUrl: "",
+  },
 ];
